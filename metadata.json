@@ -1,0 +1,6 @@
+{
+  "name": "Chinese Speech SRT Studio",
+  "description": "AI-powered Chinese audio and video transcription, Khmer summarization, and gender-separated Chinese subtitle (SRT) generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
